@@ -1,0 +1,1 @@
+Folgende Kommandos werden unterstützt:
